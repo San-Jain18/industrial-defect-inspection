@@ -1,0 +1,5 @@
+category      screw
+image AUROC   0.9375   (is the part defective?)
+pixel AUROC   0.9808   (where is the defect?)
+latency       11.4 ms/image on cuda
+memory bank   2508 patches x 512 dims

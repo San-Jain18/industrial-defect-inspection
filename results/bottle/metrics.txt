@@ -1,0 +1,5 @@
+category      bottle
+image AUROC   1.0000   (is the part defective?)
+pixel AUROC   0.9806   (where is the defect?)
+latency       14.1 ms/image on cuda
+memory bank   1638 patches x 512 dims

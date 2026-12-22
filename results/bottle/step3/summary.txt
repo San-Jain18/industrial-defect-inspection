@@ -1,0 +1,11 @@
+category bottle   pixel threshold quantile 0.999
+alignment used (classical): {'ecc': 124}
+
+STAGE 1 (image-level, PatchCore score >= 0.599)
+  defective parts rejected: 63/63
+  good parts passed:        20/20
+
+STAGE 2 (pixel-level, on rejected parts)
+method      mean IoU  regions found  false blobs  good parts flagged
+classical      0.190          62/68           21                0/20
+patchcore      0.337          67/68           23                0/20

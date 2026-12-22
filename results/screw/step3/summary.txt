@@ -1,0 +1,11 @@
+category screw   pixel threshold quantile 0.999
+alignment used (classical): {'orb': 192, 'ecc': 21, 'none': 11}
+
+STAGE 1 (image-level, PatchCore score >= 0.629)
+  defective parts rejected: 72/119
+  good parts passed:        40/41
+
+STAGE 2 (pixel-level, on rejected parts)
+method      mean IoU  regions found  false blobs  good parts flagged
+classical      0.002          7/137           63                0/41
+patchcore      0.125         78/137           38                1/41

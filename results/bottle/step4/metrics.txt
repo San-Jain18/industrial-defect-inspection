@@ -1,0 +1,8 @@
+category      bottle
+model         conv autoencoder, 1.41 M params, 128px, latent 64, 150 epochs
+image AUROC   0.8103
+pixel AUROC   0.7857
+best val MSE  0.00056
+train time    31s on cuda
+
+Compare with results/bottle/metrics.txt (PatchCore, Step 1)

@@ -1,0 +1,12 @@
+category bottle   target false-alarm rate 5%
+
+threshold                      value  defects caught  false alarms
+calibrated (95% pct)            0.55         100.0%          5.0%
+calibrated (max of good)        0.60         100.0%          0.0%
+oracle (uses test labels)       0.67         100.0%          0.0%
+
+Per defect type @ calibrated threshold 0.55:
+  broken_large         n=20   100.0% caught
+  broken_small         n=22   100.0% caught
+  contamination        n=21   100.0% caught
+  good                 n=20     5.0% rejected (false alarm)

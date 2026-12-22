@@ -1,0 +1,14 @@
+category screw   target false-alarm rate 5%
+
+threshold                      value  defects caught  false alarms
+calibrated (95% pct)            0.60          77.3%          7.3%
+calibrated (max of good)        0.63          60.5%          2.4%
+oracle (uses test labels)       0.58          92.4%         22.0%
+
+Per defect type @ calibrated threshold 0.60:
+  good                 n=41     7.3% rejected (false alarm)
+  manipulated_front    n=24    54.2% caught
+  scratch_head         n=24    83.3% caught
+  scratch_neck         n=25    92.0% caught
+  thread_side          n=23    60.9% caught
+  thread_top           n=23    95.7% caught

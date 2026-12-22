@@ -1,0 +1,13 @@
+# virtual environment
+defect_insp/
+.venv/
+__pycache__/
+
+# dataset (MVTec AD licence: CC BY-NC-SA, do not redistribute)
+data/
+
+# large / generated files
+results/*/memory_bank.pt
+results/*/step4/autoencoder.pt
+*.pt
+*.pth

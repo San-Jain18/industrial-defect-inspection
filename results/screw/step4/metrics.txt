@@ -1,0 +1,8 @@
+category      screw
+model         conv autoencoder, 1.41 M params, 128px, latent 64, 150 epochs
+image AUROC   0.6712
+pixel AUROC   0.9570
+best val MSE  0.00030
+train time    47s on cuda
+
+Compare with results/screw/metrics.txt (PatchCore, Step 1)
